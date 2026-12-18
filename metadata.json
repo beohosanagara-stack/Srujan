@@ -1,0 +1,6 @@
+{
+  "name": "Mini GPT AI",
+  "description": "A sleek dark-themed AI chatbot powered by Google Gemini with real-time streaming responses, conversation history, and responsive mobile design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
